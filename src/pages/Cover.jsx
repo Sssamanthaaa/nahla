@@ -28,7 +28,7 @@ export default function Cover() {
           <span className="tape r-3" aria-hidden="true" style={st("grid-column:4/6;grid-row:1;top:-6px;left:-14px")} />
 
           <div className="sheet z4 r-2" style={st("grid-column:1/6;grid-row:2/5")}>
-            <p className="cl">From Adam School to <em>Depop</em><small>how one closet became a shop</small></p>
+            <p className="cl">From College of Alameda to <em>Depop</em><small>how one closet became a shop</small></p>
           </div>
 
           <div className="sheet ink z4 r2" style={st("grid-column:1/5;grid-row:5/7")}>

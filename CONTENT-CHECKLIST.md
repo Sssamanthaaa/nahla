@@ -5,7 +5,7 @@ Send these over in any order. Rough is fine, we can tidy it up. Photo numbers ma
 ## About her (words)
 
 1. **One sentence intro.** How would she introduce herself?
-2. **Adam School.** What did she study, when, and what is one project she is proud of?
+2. **College of Alameda.** What did she study, when, and what is one project she is proud of?
 3. **Depop.** When did she open the shop, how many sales so far, and what does she sell most?
 4. **Her story.** What got her into thrifting?
 5. **A quote.** One line about how she picks pieces or styles things, in her own words.

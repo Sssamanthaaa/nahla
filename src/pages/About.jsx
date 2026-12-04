@@ -30,7 +30,7 @@ export default function About() {
 
           <div className="sheet z3 r1" style={st("grid-column:6/13;grid-row:1/5;margin-top:10px")}>
             <p className="kick">Feature · p. 01</p>
-            <h3>The Adam School Journey</h3>
+            <h3>The College of Alameda Journey</h3>
             <p className="lead">{t("about.lead", "Where Nahla learned how clothes are designed, styled and sold.")}</p>
             <div className="cols">
               <p>
